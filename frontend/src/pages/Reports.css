@@ -1,0 +1,20 @@
+.reports{
+  padding:40px;
+}
+
+.reports h1{
+  margin-bottom:25px;
+}
+
+.report-card{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  margin-bottom:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.report-card h3{
+  color:#2563eb;
+  margin-bottom:10px;
+}

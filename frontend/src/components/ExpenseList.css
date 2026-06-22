@@ -1,0 +1,56 @@
+.expense-list{
+  margin-top:30px;
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+
+.expense-card{
+  background:white;
+  border-radius:15px;
+  padding:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.expense-card:hover{
+  transform:translateY(-6px);
+}
+
+.expense-card h3{
+  color:#1e293b;
+  margin-bottom:10px;
+}
+
+.expense-card p{
+  color:#2563eb;
+  font-size:1.2rem;
+  font-weight:bold;
+}
+
+.expense-card span{
+  color:gray;
+}
+
+.btn-group{
+  margin-top:15px;
+  display:flex;
+  gap:10px;
+}
+
+.btn-group button{
+  border:none;
+  padding:10px 15px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.btn-group button:first-child{
+  background:#facc15;
+}
+
+.btn-group button:last-child{
+  background:#ef4444;
+  color:white;
+}

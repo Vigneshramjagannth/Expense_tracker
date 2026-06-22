@@ -1,0 +1,9 @@
+.add-expense{
+  padding:50px 20px;
+}
+
+.add-expense h1{
+  text-align:center;
+  margin-bottom:30px;
+  color:#1e293b;
+}
